@@ -1,0 +1,13 @@
+[
+    {
+        "id": "001",
+        "name": "chenlizhong",
+        "gender": "男",
+        "age": 11,
+        "class": "三年一班",
+        "phone": "10086",
+        "email": "1@1.com",
+        "address": "发给奶都拿到",
+        "registration_date": "2025-09-04"
+    }
+]
